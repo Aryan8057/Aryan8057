@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aryan--mishra--5456b9242-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-mishra-5456b9242)
 ![Location](https://img.shields.io/badge/Gurugram-India-2c5364?style=flat&logo=googlemaps&logoColor=white)
-![Role](https://img.shields.io/badge/ML%20Engineer-WhilterAI-203a43?style=flat)
+![Role](https://img.shields.io/badge/Machine%20Learning-Engineer-203a43?style=flat)
 
 </div>
 
