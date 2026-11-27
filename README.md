@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Voicebots+that+answer+real+phone+calls+%F0%9F%93%9E;SIP+%C2%B7+WebRTC+%C2%B7+LiveKit+%C2%B7+Realtime+LLMs;Fine-tuning+%26+quantizing+LLMs+on+a+4+GB+GPU;Agents+with+guardrails%2C+not+vibes" alt="Typing SVG" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aryan--mishra-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryan-mishra)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aryan%20Mishra-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-mishra-5456b9242)
 ![Location](https://img.shields.io/badge/Gurugram-India-2c5364?style=flat&logo=googlemaps&logoColor=white)
 ![Role](https://img.shields.io/badge/Data%20Scientist-WhilterAI-203a43?style=flat)
 
