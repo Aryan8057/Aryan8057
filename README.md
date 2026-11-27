@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Taking+models+from+training+to+production;Fine-tuning+%C2%B7+Quantization+%C2%B7+Serving;Real-time+voice+AI+on+AKS+%2F+EKS;Measure+it%2C+then+ship+it" alt="Typing SVG" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aryan--mishra--5456b9242-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-mishra-5456b9242)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aryan--mishra--inc-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-mishra-inc)
 ![Location](https://img.shields.io/badge/Gurugram-India-2c5364?style=flat&logo=googlemaps&logoColor=white)
 ![Role](https://img.shields.io/badge/Machine%20Learning-Engineer-203a43?style=flat)
 
